@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03",
+  "scope": "32 missing municipality geometries: actual BKG GeoPackage, replacement of old INKAR at all levels, foreign data preservation, rollback and repeat",
+  "environment": "disposable isolated PostgreSQL/PostGIS containers",
+  "values": "synthetic",
+  "bkg_geopackage_sha256": "659dafe981af54c99282394d238e16eda896707a02f967f0fe67acaf25e26a18",
+  "code_test_archive_sha256": "ccddd567a7834f0b3fee70ebc9ccbb7860866ee263d0d821f9424e096ed93f02",
+  "tests_run": 3,
+  "tests_skipped": 0,
+  "status": "passed",
+  "cleanup": "test containers and transferred test files removed",
+  "limitations": "Does not establish the complete INKAR/WFS end-to-end import or a customer-system test."
+}

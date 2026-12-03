@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierter PostGIS-Zieltabellentest mit validiertem Berliner WFS-Stage vom 26. November und Planungsraumgeometrien aus dem bereitgestellten Dump",
+  "code_test_archive_sha256": "45472e6f2fd21eb494feb0c9c06e4d1834e25a2b113448cbe0d5dbd6dcad9501",
+  "tests_run": 2,
+  "tests_skipped": 0,
+  "result": "passed",
+  "wfs_features": 542,
+  "mapped_numeric_values": 2147,
+  "indicators": 4,
+  "sentinel_values_omitted": 21,
+  "existing_dump_geometries_preserved": 541,
+  "wfs_geometries_inserted": 1,
+  "target_geometries_after_import": 542,
+  "repeat_changed_rows": 0,
+  "temporary_server_data_and_test_resources_removed": true,
+  "limitations": "Der WFS-Eingang wurde aus einem geprüften Stage wiederholt, nicht in diesem Test live abgerufen. Die Zieldatenbank war isoliert; der Test belegt keine Installation oder Abnahme in der Kundenzielumgebung."
+}

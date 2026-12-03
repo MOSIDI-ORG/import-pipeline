@@ -1,0 +1,14 @@
+{
+  "operation": "check",
+  "stage": "/data/input/inkar_target.jsonl.gz",
+  "source_id": "INKAR",
+  "report": "/data/work/inkar_check_report.json",
+  "database_dsn_environment_variable": "MOSIDI_DATABASE_DSN",
+  "notes": [
+    "This JSON contains parameter examples only; the CLI does not load it as a configuration file.",
+    "The stage must already be complete and contain final target-shaped rows.",
+    "The command requires at least 12 GiB free on the system volume and 25 GiB on the stage volume.",
+    "check accepts at most 5,000 records of at most 8 KiB each and fully verifies the stage before opening the database connection.",
+    "apply is blocked until PostgreSQL server storage can be verified and guarded."
+  ]
+}

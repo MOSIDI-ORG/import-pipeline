@@ -1,0 +1,132 @@
+{
+  "name": "mosidi-test-8ac43d790e62",
+  "networks": {
+    "isolated": {
+      "name": "mosidi-test-8ac43d790e62-net",
+      "ipam": {},
+      "external": true
+    }
+  },
+  "services": {
+    "importer": {
+      "build": {
+        "context": "__MOSIDI_TEST_ROOT__",
+        "dockerfile": "Dockerfile"
+      },
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_PASSWORD": ""
+      },
+      "init": true,
+      "networks": {
+        "isolated": {}
+      },
+      "read_only": true,
+      "tmpfs": [
+        "/tmp:size=268435456,nosuid,nodev,noexec"
+      ],
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "__MOSIDI_TEST_ROOT__/client/base-config",
+          "target": "/data/config",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "__MOSIDI_TEST_ROOT__/client/base-input",
+          "target": "/data/input",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        },
+        {
+          "type": "bind",
+          "source": "__MOSIDI_TEST_ROOT__/client/work",
+          "target": "/data/work",
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "postgis": {
+      "profiles": [
+        "local-db"
+      ],
+      "cpus": 1,
+      "command": null,
+      "container_name": "mosidi-test-8ac43d790e62-postgres",
+      "entrypoint": null,
+      "environment": {
+        "PGDATA": "/var/lib/postgresql/data",
+        "POSTGRES_DB": "mosidi_e2e_8ac43d790e62",
+        "POSTGRES_HOST_AUTH_METHOD": "scram-sha-256",
+        "POSTGRES_INITDB_ARGS": "--auth-host=scram-sha-256",
+        "POSTGRES_PASSWORD_FILE": "/run/secrets/test-password",
+        "POSTGRES_USER": "postgres"
+      },
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U \"$${POSTGRES_USER:-postgres}\" -d \"$${POSTGRES_DB:-postgres}\""
+        ],
+        "timeout": "5s",
+        "interval": "10s",
+        "retries": 12
+      },
+      "image": "sha256:57e61cca60b05756e56da5979c23f8360c13d3eb18d1cfbd9e44c467c5926c87",
+      "labels": {
+        "com.mosidi.test-run": "8ac43d790e62"
+      },
+      "logging": {
+        "driver": "none"
+      },
+      "mem_limit": "1073741824",
+      "memswap_limit": "1073741824",
+      "networks": {
+        "isolated": {
+          "aliases": [
+            "postgis"
+          ]
+        }
+      },
+      "pids_limit": 128,
+      "read_only": true,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "tmpfs": [
+        "/tmp:rw,noexec,nosuid,nodev,size=64m",
+        "/var/run/postgresql:rw,noexec,nosuid,nodev,size=64m"
+      ],
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "mosidi_postgis_data",
+          "target": "/var/lib/postgresql"
+        },
+        {
+          "type": "bind",
+          "source": "__MOSIDI_TEST_ROOT__/host-db-password",
+          "target": "/run/secrets/test-password",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "mosidi_postgis_data": {
+      "name": "mosidi-test-8ac43d790e62-pgdata",
+      "external": true
+    }
+  }
+}

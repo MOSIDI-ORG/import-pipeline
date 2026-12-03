@@ -1,0 +1,23 @@
+{
+  "source_id": "wfs:berlin:mss2025_indizes_542",
+  "insert_missing_planungsraum_geometries": true,
+  "unusable_geometry_action": "omit",
+  "granularity": "Planungsräume",
+  "geo_field": "plr_id",
+  "year_field": "zeit",
+  "time_format": "YYYYMM",
+  "key_fields": ["plr_id"],
+  "value_fields": {
+    "ew": "mss2025_indizes_542.ew",
+    "di_n": "mss2025_indizes_542.di_n",
+    "si_n": "mss2025_indizes_542.si_n",
+    "sdi_n": "mss2025_indizes_542.sdi_n"
+  },
+  "sentinel_values": {
+    "di_n": [-9999],
+    "si_n": [-9999],
+    "sdi_n": [-9999]
+  },
+  "null_policy": "skip",
+  "max_features": 10000
+}

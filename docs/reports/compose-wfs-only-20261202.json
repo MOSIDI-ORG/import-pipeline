@@ -1,0 +1,44 @@
+{
+  "started_at": "2026-12-02T10:26:10.316645+00:00",
+  "duration_seconds": 15.081,
+  "sources": [
+    {
+      "source_id": "geometry-only:brandenburg-gemeinden",
+      "source_type": "wfs",
+      "status": "success",
+      "duration_seconds": 15.06,
+      "added": 0,
+      "changed": 0,
+      "deleted": 0,
+      "warnings": [
+        "Der WFS-Abruf belegt keinen atomaren Datenstand.",
+        "Vorhandene gemeinsame Geometrien wurden erhalten.",
+        "Eine konfigurierte WFS-Zählmetadaten-Ausnahme wurde angewendet; Details stehen unter metadata_exceptions."
+      ],
+      "error": null,
+      "metadata_exceptions": [
+        {
+          "code": "known_wfs_feature_number_returned_mismatch",
+          "format": "GML",
+          "endpoint": "https://isk.geobasis-bb.de/ows/vg_wfs",
+          "type_name": "app:gem",
+          "field": "numberReturned",
+          "reported": 0,
+          "parsed": 413,
+          "policy": "explicit_known_brandenburg_app_gem_zero",
+          "occurrences": 1
+        }
+      ],
+      "input_features": 413,
+      "mapped_attributes": 0,
+      "skipped_attributes": 0,
+      "attributes_preserved": null,
+      "features_added": 0,
+      "features_changed": 0,
+      "features_deleted": 0,
+      "target_matched": 413,
+      "target_inserted": 0,
+      "source_scope_complete": true
+    }
+  ]
+}

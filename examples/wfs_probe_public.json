@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "id": "geobasis-brandenburg-test",
+      "kind": "wfs",
+      "config": {
+        "url": "https://isk.geobasis-bb.de/ows/vg_wfs",
+        "type_name": "app:bb_flaeche",
+        "page_size": 5,
+        "max_features": 5,
+        "max_response_bytes": 4194304,
+        "timeout": 25
+      }
+    }
+  ]
+}

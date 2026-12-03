@@ -1,0 +1,154 @@
+{
+  "sources": [
+    {
+      "id": "regionalstatistik:14111-01-04-4-B:berlin-bezirke:2025",
+      "source": {
+        "path": "/data/input/14111-01-04-4-B_de_flat.zip",
+        "zip_member": "14111-01-04-4-B_de_flat.csv",
+        "delimiter": ";",
+        "encoding": "utf-8-sig"
+      },
+      "stage_path": "/data/work/election-berlin-{run_id}.jsonl.gz",
+      "mapping": {
+        "source_id": "regionalstatistik:14111-01-04-4-B:berlin-bezirke:2025",
+        "granularity": "Bezirke",
+        "geo_field": "1_variable_attribute_code",
+        "time_field": "time",
+        "value_field": "value",
+        "indicator_fields": [
+          "statistics_code",
+          "value_variable_code",
+          "value_unit",
+          "2_variable_code",
+          "2_variable_attribute_code"
+        ],
+        "key_fields": [
+          "statistics_code",
+          "time",
+          "1_variable_code",
+          "1_variable_attribute_code",
+          "2_variable_code",
+          "2_variable_attribute_code",
+          "value_variable_code",
+          "value_unit"
+        ],
+        "filters": {
+          "time": [
+            "2025-02-23"
+          ],
+          "1_variable_code": [
+            "KREISE"
+          ],
+          "1_variable_attribute_code": [
+            "11001001",
+            "11002002",
+            "11003003",
+            "11004004",
+            "11005005",
+            "11006006",
+            "11007007",
+            "11008008",
+            "11009009",
+            "11010010",
+            "11011011",
+            "11012012"
+          ]
+        },
+        "geo_crosswalk": {
+          "target_granularity": "Bezirke",
+          "entries": [
+            {
+              "source": "11001001",
+              "target": "01",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11002002",
+              "target": "02",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11003003",
+              "target": "03",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11004004",
+              "target": "04",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11005005",
+              "target": "05",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11006006",
+              "target": "06",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11007007",
+              "target": "07",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11008008",
+              "target": "08",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11009009",
+              "target": "09",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11010010",
+              "target": "10",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11011011",
+              "target": "11",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            },
+            {
+              "source": "11012012",
+              "target": "12",
+              "valid_from": 2025,
+              "valid_to": 2025,
+              "evidence": "AfS Berlin-Brandenburg SB A V 3 - j / 24, Tabelle 3, https://download.statistik-berlin-brandenburg.de/95fdb78e11c13ab3/1f192ca9acec/SB_A05-03-00_2024j01_BE.pdf; 2025 CSV labels and supplied dump Bezirke.gen/nationalco agree."
+            }
+          ]
+        },
+        "skipped_value_action": "omit",
+        "decimal_separator": ",",
+        "quality_field": "value_q",
+        "required_quality": "e",
+        "max_rows": 50000
+      }
+    }
+  ]
+}

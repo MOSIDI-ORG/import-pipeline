@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "id": "regionalstatistik:12411-11-01-5",
+      "source": {
+        "path": "/data/input/12411-11-01-5_de_flat.zip",
+        "zip_member": "12411-11-01-5_de_flat.csv",
+        "delimiter": ";"
+      },
+      "stage_path": "/data/work/population-{run_id}.jsonl.gz",
+      "mapping": {
+        "source_id": "regionalstatistik:12411-11-01-5",
+        "granularity": "Gemeindeebene",
+        "geo_field": "1_variable_attribute_code",
+        "time_field": "time",
+        "value_field": "value",
+        "indicator_fields": [
+          "statistics_code",
+          "value_variable_code",
+          "2_variable_code",
+          "2_variable_attribute_code",
+          "3_variable_code",
+          "3_variable_attribute_code"
+        ],
+        "key_fields": [
+          "statistics_code",
+          "time",
+          "1_variable_code",
+          "1_variable_attribute_code",
+          "2_variable_code",
+          "2_variable_attribute_code",
+          "3_variable_code",
+          "3_variable_attribute_code",
+          "value_variable_code"
+        ],
+        "filters": {
+          "1_variable_code": [
+            "GEMEIN"
+          ]
+        },
+        "skipped_value_action": "omit",
+        "decimal_separator": ",",
+        "quality_field": "value_q",
+        "required_quality": "e",
+        "max_rows": 500000
+      }
+    }
+  ]
+}

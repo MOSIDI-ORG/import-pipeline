@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "scope": "BORIS target table: numeric land value, date, polygon geometries, multiple municipality assignments, source attributes, repeat and rollback",
+  "environment": "disposable isolated PostgreSQL/PostGIS containers",
+  "data": "synthetic",
+  "code_test_archive_sha256": "5a3da8c228a57a34067747fdedb0106d304685ae204a62093a400e6c2eeb53e9",
+  "tests_run": 7,
+  "tests_skipped": 0,
+  "status": "passed",
+  "cleanup": "test containers and transferred test files removed",
+  "limitations": "Does not establish a complete live BORIS WFS fetch, combined import, or a customer-system test."
+}

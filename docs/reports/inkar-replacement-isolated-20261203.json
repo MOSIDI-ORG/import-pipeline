@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "scope": "INKAR source replacement, repeat, foreign sources, rollback and related bulk checks",
+  "environment": "disposable isolated PostgreSQL/PostGIS containers",
+  "data": "synthetic",
+  "code_test_archive_sha256": "45352da9a2354b8a98aea76f8e184d70fdae8981e8d3d4c0bd831671e9880e48",
+  "tests_run": 50,
+  "tests_skipped": 0,
+  "status": "passed",
+  "cleanup": "test containers and transferred test files removed",
+  "limitations": "Does not establish the BKG GeoPackage path, complete actual INKAR import, BORIS integration, or a customer-system test."
+}

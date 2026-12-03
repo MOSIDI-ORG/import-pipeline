@@ -1,0 +1,58 @@
+services:
+  demo-db:
+    image: postgis/postgis:18-3.7
+    cpus: 1.0
+    mem_limit: 768m
+    pids_limit: 128
+    environment:
+      POSTGRES_DB: mosidi_demo
+      POSTGRES_USER: mosidi_demo
+      # Only synthetic, disposable data on an isolated network; no host port.
+      POSTGRES_HOST_AUTH_METHOD: trust
+      PGDATA: /var/lib/postgresql/data/pgdata
+    volumes:
+      - type: bind
+        source: ./init.sql
+        target: /docker-entrypoint-initdb.d/10-mosidi-demo.sql
+        read_only: true
+        bind:
+          create_host_path: false
+    tmpfs:
+      - /var/lib/postgresql:rw,nosuid,nodev,size=536870912
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U mosidi_demo -d mosidi_demo"]
+      interval: 2s
+      timeout: 3s
+      retries: 45
+    networks: [demo]
+
+  demo:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    init: true
+    cpus: 1.0
+    mem_limit: 512m
+    pids_limit: 128
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      demo-db:
+        condition: service_healthy
+    environment:
+      MOSIDI_DATABASE_DSN: "host=demo-db port=5432 dbname=mosidi_demo user=mosidi_demo"
+    entrypoint: ["/opt/mosidi-venv/bin/python", "/demo/run_demo.py"]
+    working_dir: /data/work
+    volumes:
+      - type: bind
+        source: ./run_demo.py
+        target: /demo/run_demo.py
+        read_only: true
+        bind:
+          create_host_path: false
+    networks: [demo]
+
+networks:
+  demo:
+    internal: true

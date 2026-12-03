@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "id": "geometry-only:brandenburg-gemeinden",
+      "mapping": {
+        "source_id": "geometry-only:brandenburg-gemeinden",
+        "kind": "municipality_geometry"
+      },
+      "source": {
+        "url": "https://isk.geobasis-bb.de/ows/vg_wfs",
+        "type_name": "app:gem",
+        "allow_brandenburg_app_gem_number_returned_zero": true,
+        "srs_name": "EPSG:4326",
+        "page_size": 500,
+        "max_features": 500,
+        "timeout": 60,
+        "max_response_bytes": 67108864,
+        "max_total_bytes": 67108864,
+        "gml_fields_as_strings": true
+      },
+      "stage_path": "/replace/with/existing-directory/brandenburg-gemeinden-{run_id}.jsonl.gz"
+    }
+  ]
+}

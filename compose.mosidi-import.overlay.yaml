@@ -1,0 +1,10 @@
+services:
+  mosidi-import-cli:
+    extends:
+      file: ${MOSIDI_IMPORTSERVICE_DIR:?Set MOSIDI_IMPORTSERVICE_DIR to the importer checkout}/compose.yaml
+      service: importer
+    build:
+      context: ${MOSIDI_IMPORTSERVICE_DIR:?Set MOSIDI_IMPORTSERVICE_DIR to the importer checkout}
+    entrypoint: ["/opt/mosidi-venv/bin/mosidi-import"]
+    command: ["--help"]
+    profiles: ["mosidi-cli"]

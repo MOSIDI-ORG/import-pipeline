@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierter PostGIS-Test mit synthetischen Berliner Testobjekten",
+  "source": "wfs:berlin:mss2025_indizes_542",
+  "code_test_archive_sha256": "e8b4159af962db473fed0c382e896c1b84e0ff87afcfb1eaf6f8673a4b6155a3",
+  "tests_run": 1,
+  "tests_skipped": 0,
+  "result": "passed",
+  "verified": [
+    "Fehlende Planungsraumgeometrie in der bestehenden Zieltabelle ergänzt",
+    "Vorhandene Geometrie unverändert erhalten",
+    "Unveränderter Wiederholungslauf ohne neue Einfügung",
+    "Rollback nach Fehler bei der nachfolgenden Referenzprüfung"
+  ],
+  "container_and_temporary_files_removed": true,
+  "limitations": "Synthetische Daten; kein vollständiger Live-WFS- oder Kundenzieltest."
+}

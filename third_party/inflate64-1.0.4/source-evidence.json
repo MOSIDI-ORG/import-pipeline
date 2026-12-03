@@ -1,0 +1,21 @@
+{
+  "component": "inflate64",
+  "files": {
+    "COPYING": {
+      "bytes": 26530,
+      "sha256": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+    },
+    "LICENSES.txt": {
+      "bytes": 1869,
+      "sha256": "3c24c33dfc8583c98863f307b041805584c959f99d6b9074879eb758cddbefcd"
+    },
+    "inflate64-1.0.4.tar.gz": {
+      "bytes": 902542,
+      "sha256": "b398c686960c029777afc0ed281a86f66adb956cfc3fbf6667cc6453f7b407ce"
+    }
+  },
+  "origin": "https://pypi.org/project/inflate64/1.0.4/",
+  "schema": "mosidi-third-party-source-evidence-v1",
+  "scope": "Original PyPI source archive and unmodified license notices; test image version only, not a complete license or distribution assessment.",
+  "version": "1.0.4"
+}

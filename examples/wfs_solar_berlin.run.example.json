@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "id": "wfs:solaratlas:solaratlas_solarbericht",
+      "source": {
+        "url": "https://energieportal-brandenburg.de/geoserver/solaratlas/wfs",
+        "type_name": "solaratlas:solaratlas_solarbericht",
+        "sort_by": "uuid",
+        "srs_name": "EPSG:4326",
+        "page_size": 50,
+        "max_features": 10000
+      },
+      "mapping_file": "/data/config/wfs_solar.example.json",
+      "stage_path": "/data/work/solaratlas-{run_id}.jsonl.gz"
+    },
+    {
+      "id": "wfs:berlin:mss2025_indizes_542",
+      "source": {
+        "url": "https://gdi.berlin.de/services/wfs/mss_2025",
+        "type_name": "mss_2025:mss2025_indizes_542",
+        "sort_by": "plr_id",
+        "srs_name": "EPSG:4326",
+        "page_size": 1000,
+        "max_features": 10000
+      },
+      "mapping_file": "/data/config/wfs_berlin_population_sentinel.example.json",
+      "stage_path": "/data/work/berlin-mss-{run_id}.jsonl.gz"
+    }
+  ]
+}

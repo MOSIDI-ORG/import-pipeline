@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierte BORIS-Regressionstests mit GDAL und PostgreSQL/PostGIS",
+  "code_test_archive_sha256": "8129299b57f81dbfbcc91141de679bbd7239b3a58d2864482ed3b631003548c1",
+  "tests_run": 35,
+  "tests_skipped": 0,
+  "result": "passed",
+  "verified": [
+    "Flächenabruf über referenzierte Kennungen und vollständige Zuordnung zu den Bodenrichtwerten",
+    "Getrennte Zählung globaler und referenzierter Flächen",
+    "Große Einzelgeometrien, GDAL-Verarbeitung und PostGIS-Zielimport mit Rollback",
+    "Erhalt der GML-Identifier und codeSpace-Angaben sowie Prüfung ihrer Flächenzuordnung",
+    "Begrenzte Wiederholungen bei vorübergehenden HTTP-Dienstfehlern"
+  ],
+  "container_and_temporary_files_removed": true,
+  "limitations": "Synthetische Daten und simulierte WFS-Antworten; der vollständige Liveabruf und die Kundenzielumgebung sind nicht durch diesen Test belegt."
+}

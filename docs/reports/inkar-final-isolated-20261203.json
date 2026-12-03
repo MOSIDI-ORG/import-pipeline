@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierte PostgreSQL-/PostGIS-Tests des INKAR-Vollersatzes und der Katalogpflege mit synthetischen Daten",
+  "code_test_archive_sha256": "1ffad2464fdd49e99add76362e1e7f75436cb236958ec6f4b3e80a40a61d7e36",
+  "tests_run": 54,
+  "tests_skipped": 0,
+  "result": "passed",
+  "verified": [
+    "Vollständiger Austausch des bisherigen INKAR-Quellbestands im Test",
+    "Erhalt anderer Quellen, ihrer Percentile und gemeinsamer Geometrien",
+    "Rücksetzen eigener alter Percentile auch bei unverändertem Schlüssel",
+    "Katalogeinträge, Zeiträume, Erhalt vorhandener Titel und Aktualisierung der materialisierten Sicht",
+    "Fremdquellenkonflikte, Wiederholung und Transaktions-Rollback"
+  ],
+  "container_and_temporary_files_removed": true,
+  "limitations": "Synthetische Daten; der vollständige gemeinsame Import und die Kundenzielumgebung sind nicht durch diesen Test belegt."
+}

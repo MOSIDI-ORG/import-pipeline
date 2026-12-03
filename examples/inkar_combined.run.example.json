@@ -1,0 +1,9 @@
+{
+  "source_id": "INKAR",
+  "stage_path": "/data/input/inkar-target.jsonl.gz",
+  "expected_stage_sha256": "REPLACE_WITH_64_CHARACTER_SHA256_FROM_MAPPING_REPORT",
+  "indicator_fields": ["Bereich", "Kuerzel", "Indikator"],
+  "bkg_geopackage_path": "/data/input/bkg_vg250_ew_2023.gpkg",
+  "replace_source_scope": true,
+  "sync_inkar_catalog": true
+}

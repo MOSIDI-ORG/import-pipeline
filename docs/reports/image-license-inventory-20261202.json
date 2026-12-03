@@ -1,0 +1,1093 @@
+{
+  "debian_packages": [
+    {
+      "name": "adduser",
+      "version": "3.134",
+      "copyright_present": true
+    },
+    {
+      "name": "apt",
+      "version": "2.6.2",
+      "copyright_present": true
+    },
+    {
+      "name": "base-files",
+      "version": "12.4+deb12u15",
+      "copyright_present": true
+    },
+    {
+      "name": "base-passwd",
+      "version": "3.6.1",
+      "copyright_present": true
+    },
+    {
+      "name": "bash",
+      "version": "5.2.15-2+b13",
+      "copyright_present": true
+    },
+    {
+      "name": "bsdutils",
+      "version": "1:2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "ca-certificates",
+      "version": "20250419~deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "coreutils",
+      "version": "9.1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "dash",
+      "version": "0.5.12-2",
+      "copyright_present": true
+    },
+    {
+      "name": "debconf",
+      "version": "1.5.82",
+      "copyright_present": true
+    },
+    {
+      "name": "debian-archive-keyring",
+      "version": "2023.3+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "debianutils",
+      "version": "5.7-0.5~deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "diffutils",
+      "version": "1:3.8-4",
+      "copyright_present": true
+    },
+    {
+      "name": "dpkg",
+      "version": "1.21.23",
+      "copyright_present": true
+    },
+    {
+      "name": "e2fsprogs",
+      "version": "1.47.0-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "findutils",
+      "version": "4.9.0-4",
+      "copyright_present": true
+    },
+    {
+      "name": "fontconfig-config",
+      "version": "2.14.1-4",
+      "copyright_present": true
+    },
+    {
+      "name": "fonts-dejavu-core",
+      "version": "2.37-6",
+      "copyright_present": true
+    },
+    {
+      "name": "gcc-12-base",
+      "version": "12.2.0-14+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "gdal-data",
+      "version": "3.6.2+dfsg-1",
+      "copyright_present": true
+    },
+    {
+      "name": "gdal-plugins",
+      "version": "3.6.2+dfsg-1+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "gpgv",
+      "version": "2.2.40-1.1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "grep",
+      "version": "3.8-5",
+      "copyright_present": true
+    },
+    {
+      "name": "gzip",
+      "version": "1.12-1",
+      "copyright_present": true
+    },
+    {
+      "name": "hostname",
+      "version": "3.23+nmu1",
+      "copyright_present": true
+    },
+    {
+      "name": "init-system-helpers",
+      "version": "1.65.2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libacl1",
+      "version": "2.3.1-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libaec0",
+      "version": "1.0.6-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libaom3",
+      "version": "3.6.0-1+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libapt-pkg6.0",
+      "version": "2.6.2",
+      "copyright_present": true
+    },
+    {
+      "name": "libarmadillo11",
+      "version": "1:11.4.2+dfsg-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libarpack2",
+      "version": "3.8.0-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libattr1",
+      "version": "1:2.5.1-4",
+      "copyright_present": true
+    },
+    {
+      "name": "libaudit-common",
+      "version": "1:3.0.9-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libaudit1",
+      "version": "1:3.0.9-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libblas3",
+      "version": "3.11.0-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libblkid1",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libblosc1",
+      "version": "1.21.3+ds-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libbrotli1",
+      "version": "1.0.9-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libbz2-1.0",
+      "version": "1.0.8-5+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libc-bin",
+      "version": "2.36-9+deb12u14",
+      "copyright_present": true
+    },
+    {
+      "name": "libc6",
+      "version": "2.36-9+deb12u14",
+      "copyright_present": true
+    },
+    {
+      "name": "libcap-ng0",
+      "version": "0.8.3-1+b3",
+      "copyright_present": true
+    },
+    {
+      "name": "libcap2",
+      "version": "1:2.66-4+deb12u3+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libcfitsio10",
+      "version": "4.2.0-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libcom-err2",
+      "version": "1.47.0-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "libcrypt1",
+      "version": "1:4.4.33-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libcurl3-gnutls",
+      "version": "7.88.1-10+deb12u15",
+      "copyright_present": true
+    },
+    {
+      "name": "libcurl4",
+      "version": "7.88.1-10+deb12u15",
+      "copyright_present": true
+    },
+    {
+      "name": "libdav1d6",
+      "version": "1.0.0-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libdb5.3",
+      "version": "5.3.28+dfsg2-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libde265-0",
+      "version": "1.0.11-1+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libdebconfclient0",
+      "version": "0.270",
+      "copyright_present": true
+    },
+    {
+      "name": "libdeflate0",
+      "version": "1.14-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libexpat1",
+      "version": "2.5.0-1+deb12u5",
+      "copyright_present": true
+    },
+    {
+      "name": "libext2fs2",
+      "version": "1.47.0-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "libffi8",
+      "version": "3.4.4-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libfontconfig1",
+      "version": "2.14.1-4",
+      "copyright_present": true
+    },
+    {
+      "name": "libfreetype6",
+      "version": "2.12.1+dfsg-5+deb12u4",
+      "copyright_present": true
+    },
+    {
+      "name": "libfreexl1",
+      "version": "1.0.6-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libfyba0",
+      "version": "4.1.1-8",
+      "copyright_present": true
+    },
+    {
+      "name": "libgcc-s1",
+      "version": "12.2.0-14+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgcrypt20",
+      "version": "1.10.1-3+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgdal32",
+      "version": "3.6.2+dfsg-1+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "libgeos-c1v5",
+      "version": "3.11.1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgeos3.11.1",
+      "version": "3.11.1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgeotiff5",
+      "version": "1.7.1-2+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgfortran5",
+      "version": "12.2.0-14+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgif7",
+      "version": "5.2.1-2.5+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgmp10",
+      "version": "2:6.2.1+dfsg1-1.1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgnutls30",
+      "version": "3.7.9-2+deb12u7",
+      "copyright_present": true
+    },
+    {
+      "name": "libgpg-error0",
+      "version": "1.46-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libgssapi-krb5-2",
+      "version": "1.20.1-2+deb12u5",
+      "copyright_present": true
+    },
+    {
+      "name": "libhdf4-0-alt",
+      "version": "4.2.15-5",
+      "copyright_present": true
+    },
+    {
+      "name": "libhdf5-103-1",
+      "version": "1.10.8+repack1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libhdf5-hl-100",
+      "version": "1.10.8+repack1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libheif1",
+      "version": "1.15.1-1+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libhogweed6",
+      "version": "3.8.1-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libicu72",
+      "version": "72.1-3+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libidn2-0",
+      "version": "2.3.3-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libjbig0",
+      "version": "2.1-6.1",
+      "copyright_present": true
+    },
+    {
+      "name": "libjpeg62-turbo",
+      "version": "1:2.1.5-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libjson-c5",
+      "version": "0.16-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libk5crypto3",
+      "version": "1.20.1-2+deb12u5",
+      "copyright_present": true
+    },
+    {
+      "name": "libkeyutils1",
+      "version": "1.6.3-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libkmlbase1",
+      "version": "1.3.0-10",
+      "copyright_present": true
+    },
+    {
+      "name": "libkmldom1",
+      "version": "1.3.0-10",
+      "copyright_present": true
+    },
+    {
+      "name": "libkmlengine1",
+      "version": "1.3.0-10",
+      "copyright_present": true
+    },
+    {
+      "name": "libkrb5-3",
+      "version": "1.20.1-2+deb12u5",
+      "copyright_present": true
+    },
+    {
+      "name": "libkrb5support0",
+      "version": "1.20.1-2+deb12u5",
+      "copyright_present": true
+    },
+    {
+      "name": "liblapack3",
+      "version": "3.11.0-2",
+      "copyright_present": true
+    },
+    {
+      "name": "liblcms2-2",
+      "version": "2.14-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libldap-2.5-0",
+      "version": "2.5.13+dfsg-5",
+      "copyright_present": true
+    },
+    {
+      "name": "liblerc4",
+      "version": "4.0.0+ds-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libltdl7",
+      "version": "2.4.7-7~deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "liblz4-1",
+      "version": "1.9.4-1",
+      "copyright_present": true
+    },
+    {
+      "name": "liblzma5",
+      "version": "5.4.1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libmariadb3",
+      "version": "1:10.11.19-0+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libmd0",
+      "version": "1.0.4-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libminizip1",
+      "version": "1.1-8+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libmount1",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libncursesw6",
+      "version": "6.4-4",
+      "copyright_present": true
+    },
+    {
+      "name": "libnetcdf19",
+      "version": "1:4.9.0-3+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libnettle8",
+      "version": "3.8.1-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libnghttp2-14",
+      "version": "1.52.0-1+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libnsl2",
+      "version": "1.3.0-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libnspr4",
+      "version": "2:4.35-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libnss3",
+      "version": "2:3.87.1-1+deb12u4",
+      "copyright_present": true
+    },
+    {
+      "name": "libnuma1",
+      "version": "2.0.16-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libodbc2",
+      "version": "2.3.11-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libodbcinst2",
+      "version": "2.3.11-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libogdi4.1",
+      "version": "4.1.0+ds-6",
+      "copyright_present": true
+    },
+    {
+      "name": "libopenjp2-7",
+      "version": "2.5.0-2+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libp11-kit0",
+      "version": "0.24.1-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpam-modules",
+      "version": "1.5.2-6+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpam-modules-bin",
+      "version": "1.5.2-6+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpam-runtime",
+      "version": "1.5.2-6+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpam0g",
+      "version": "1.5.2-6+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpcre2-8-0",
+      "version": "10.42-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libpng16-16",
+      "version": "1.6.39-2+deb12u6",
+      "copyright_present": true
+    },
+    {
+      "name": "libpoppler126",
+      "version": "22.12.0-2+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libpq5",
+      "version": "15.20-0+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libproj25",
+      "version": "9.1.1-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libpsl5",
+      "version": "0.21.2-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libpython3-stdlib",
+      "version": "3.11.2-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libpython3.11-minimal",
+      "version": "3.11.2-6+deb12u9",
+      "copyright_present": true
+    },
+    {
+      "name": "libpython3.11-stdlib",
+      "version": "3.11.2-6+deb12u9",
+      "copyright_present": true
+    },
+    {
+      "name": "libqhull-r8.0",
+      "version": "2020.2-5",
+      "copyright_present": true
+    },
+    {
+      "name": "libquadmath0",
+      "version": "12.2.0-14+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libreadline8",
+      "version": "8.2-1.3",
+      "copyright_present": true
+    },
+    {
+      "name": "librtmp1",
+      "version": "2.4+20151223.gitfa8646d.1-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "librttopo1",
+      "version": "1.1.0-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libsasl2-2",
+      "version": "2.1.28+dfsg-10+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libsasl2-modules-db",
+      "version": "2.1.28+dfsg-10+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libseccomp2",
+      "version": "2.5.4-1+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libselinux1",
+      "version": "3.4-1+b6",
+      "copyright_present": true
+    },
+    {
+      "name": "libsemanage-common",
+      "version": "3.4-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libsemanage2",
+      "version": "3.4-1+b5",
+      "copyright_present": true
+    },
+    {
+      "name": "libsepol2",
+      "version": "3.4-2.1",
+      "copyright_present": true
+    },
+    {
+      "name": "libsmartcols1",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libsnappy1v5",
+      "version": "1.1.9-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libspatialite7",
+      "version": "5.0.1-3",
+      "copyright_present": true
+    },
+    {
+      "name": "libsqlite3-0",
+      "version": "3.40.1-2+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libss2",
+      "version": "1.47.0-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "libssh2-1",
+      "version": "1.10.0-3+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libssl3",
+      "version": "3.0.22-1~deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libstdc++6",
+      "version": "12.2.0-14+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libsuperlu5",
+      "version": "5.3.0+dfsg1-2+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libsystemd0",
+      "version": "252.39-1~deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libsz2",
+      "version": "1.0.6-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libtasn1-6",
+      "version": "4.19.0-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libtiff6",
+      "version": "4.5.0-6+deb12u4",
+      "copyright_present": true
+    },
+    {
+      "name": "libtinfo6",
+      "version": "6.4-4",
+      "copyright_present": true
+    },
+    {
+      "name": "libtirpc-common",
+      "version": "1.3.3+ds-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libtirpc3",
+      "version": "1.3.3+ds-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libudev1",
+      "version": "252.39-1~deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "libunistring2",
+      "version": "1.0-2",
+      "copyright_present": true
+    },
+    {
+      "name": "liburiparser1",
+      "version": "0.9.7+dfsg-2",
+      "copyright_present": true
+    },
+    {
+      "name": "libuuid1",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "libwebp7",
+      "version": "1.2.4-0.2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "libx265-199",
+      "version": "3.5-2+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "libxerces-c3.2",
+      "version": "3.2.4+debian-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libxml2",
+      "version": "2.9.14+dfsg-1.3~deb12u6",
+      "copyright_present": true
+    },
+    {
+      "name": "libxxhash0",
+      "version": "0.8.1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "libzstd1",
+      "version": "1.5.4+dfsg2-5",
+      "copyright_present": true
+    },
+    {
+      "name": "login",
+      "version": "1:4.13+dfsg1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "logsave",
+      "version": "1.47.0-2+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "mariadb-common",
+      "version": "1:10.11.19-0+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "mawk",
+      "version": "1.3.4.20200120-3.1",
+      "copyright_present": true
+    },
+    {
+      "name": "media-types",
+      "version": "10.0.0",
+      "copyright_present": true
+    },
+    {
+      "name": "mount",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "mysql-common",
+      "version": "5.8+1.1.0",
+      "copyright_present": true
+    },
+    {
+      "name": "ncurses-base",
+      "version": "6.4-4",
+      "copyright_present": true
+    },
+    {
+      "name": "ncurses-bin",
+      "version": "6.4-4",
+      "copyright_present": true
+    },
+    {
+      "name": "openssl",
+      "version": "3.0.22-1~deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "passwd",
+      "version": "1:4.13+dfsg1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "perl-base",
+      "version": "5.36.0-7+deb12u4",
+      "copyright_present": true
+    },
+    {
+      "name": "proj-data",
+      "version": "9.1.1-1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3",
+      "version": "3.11.2-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-distutils",
+      "version": "3.11.2-3",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-gdal",
+      "version": "3.6.2+dfsg-1+b2",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-lib2to3",
+      "version": "3.11.2-3",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-minimal",
+      "version": "3.11.2-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-numpy",
+      "version": "1:1.24.2-1+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-pip",
+      "version": "23.0.1+dfsg-1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-pip-whl",
+      "version": "23.0.1+dfsg-1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-pkg-resources",
+      "version": "66.1.1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-psycopg",
+      "version": "3.1.7-4",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-setuptools",
+      "version": "66.1.1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-setuptools-whl",
+      "version": "66.1.1-1+deb12u2",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-typing-extensions",
+      "version": "4.4.0-1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-venv",
+      "version": "3.11.2-1+b1",
+      "copyright_present": true
+    },
+    {
+      "name": "python3-wheel",
+      "version": "0.38.4-2",
+      "copyright_present": true
+    },
+    {
+      "name": "python3.11",
+      "version": "3.11.2-6+deb12u9",
+      "copyright_present": true
+    },
+    {
+      "name": "python3.11-minimal",
+      "version": "3.11.2-6+deb12u9",
+      "copyright_present": true
+    },
+    {
+      "name": "python3.11-venv",
+      "version": "3.11.2-6+deb12u9",
+      "copyright_present": true
+    },
+    {
+      "name": "readline-common",
+      "version": "8.2-1.3",
+      "copyright_present": true
+    },
+    {
+      "name": "sed",
+      "version": "4.9-1+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "sysvinit-utils",
+      "version": "3.06-4",
+      "copyright_present": true
+    },
+    {
+      "name": "tar",
+      "version": "1.34+dfsg-1.2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "tzdata",
+      "version": "2026f-0+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "unixodbc-common",
+      "version": "2.3.11-2+deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "usr-is-merged",
+      "version": "37~deb12u1",
+      "copyright_present": true
+    },
+    {
+      "name": "util-linux",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "util-linux-extra",
+      "version": "2.38.1-5+deb12u3",
+      "copyright_present": true
+    },
+    {
+      "name": "zlib1g",
+      "version": "1:1.2.13.dfsg-1",
+      "copyright_present": true
+    }
+  ],
+  "python_packages": [
+    {
+      "name": "GDAL",
+      "version": "3.6.2",
+      "license_metadata": "MIT"
+    },
+    {
+      "name": "inflate64",
+      "version": "1.0.4",
+      "license_metadata": "LGPL-2.1-or-later"
+    },
+    {
+      "name": "mosidi-importservice",
+      "version": "0.0.1.dev0",
+      "license_metadata": null
+    },
+    {
+      "name": "numpy",
+      "version": "1.24.2",
+      "license_metadata": "BSD-3-Clause"
+    },
+    {
+      "name": "pip",
+      "version": "23.0.1",
+      "license_metadata": "MIT"
+    },
+    {
+      "name": "pip",
+      "version": "23.0.1",
+      "license_metadata": "MIT"
+    },
+    {
+      "name": "psycopg",
+      "version": "3.1.7",
+      "license_metadata": "GNU Lesser General Public License v3 (LGPLv3)"
+    },
+    {
+      "name": "setuptools",
+      "version": "66.1.1",
+      "license_metadata": null
+    },
+    {
+      "name": "setuptools",
+      "version": "66.1.1",
+      "license_metadata": null
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.4.0",
+      "license_metadata": null
+    },
+    {
+      "name": "wheel",
+      "version": "0.38.4",
+      "license_metadata": "MIT"
+    }
+  ],
+  "missing_debian_copyright": [],
+  "scope": "Installed test image; notices are not a completed legal assessment."
+}

@@ -1,0 +1,8 @@
+*
+!pyproject.toml
+!THIRD_PARTY.md
+!src/
+!src/**
+!third_party/
+!third_party/inflate64-1.0.4/
+!third_party/inflate64-1.0.4/**

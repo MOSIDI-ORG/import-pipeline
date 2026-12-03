@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-26",
+  "scope": "Gemeinsamer Test mit einer Regionalstatistik-CSV und dem live abgerufenen SolarAtlas-WFS",
+  "original_report_sha256": "17e0523ae77f44c094c0578106f592d087bbf217fd7eb7ab4e86db1e02586664",
+  "result": "passed",
+  "csv_rows_read": 126801,
+  "csv_values_imported": 18,
+  "csv_municipalities_selected": 2,
+  "wfs_features_imported": 413,
+  "wfs_numeric_indicators_per_feature": 1,
+  "foreign_rows_preserved": 1,
+  "limitations": "Älterer Programmstand und synthetische Zielgeometrien; die CSV-Auswahl umfasste nur zwei Gemeinden. Kein vollständiger Combined-Lauf mit INKAR und BKG."
+}

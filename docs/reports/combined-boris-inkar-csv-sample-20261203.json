@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "scope": "Gemeinsamer isolierter Import eines vollständigen BORIS-WFS und einer INKAR-CSV-Stichprobe",
+  "result": "passed",
+  "source_code_archive_sha256": "9daf17a31ae3c65f185ab9ecb0259b886d8a1a51c5bba6abb37ca3a26384a89c",
+  "original_test_result_sha256": "31266eb24c76ec93bc0892863cbc4727baa27ee2eef1e5124262f96957e653d5",
+  "combined_report_sha256": "c1b3a344c77e38f1d5cc8e64914a44b796271dacf398bb46b1e8ed36c55af318",
+  "wfs_facts": 113293,
+  "wfs_referenced_areas": 113293,
+  "database_wfs_facts": 113293,
+  "database_wfs_areas": 113293,
+  "inkar_original_csv_sample_rows": 20,
+  "inkar_database_rows": 20,
+  "inkar_rows_with_matching_geography": 20,
+  "inkar_catalog_groups": 1,
+  "foreign_test_row_preserved": 1,
+  "inkar_sample_previously_imported_for_precheck": true,
+  "inkar_added_in_combined_run": 0,
+  "test_geometry": "synthetic",
+  "duration_seconds_wfs": 2250.7,
+  "temporary_server_data_and_test_resources_removed": true,
+  "limitations": "Die INKAR-CSV ist eine 20-Zeilen-Stichprobe aus dem Original und wurde vor dem gemeinsamen Lauf einmal separat importiert. Die Testgeometrien sind synthetisch. Der mehrteilige WFS-Abruf ist keine atomare Momentaufnahme. Kein Import oder Abnahmenachweis in der Kundenzielumgebung."
+}

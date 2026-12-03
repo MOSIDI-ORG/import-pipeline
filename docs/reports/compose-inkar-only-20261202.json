@@ -1,0 +1,38 @@
+{
+  "started_at": "2026-12-02T10:26:26.263721+00:00",
+  "duration_seconds": 6.819,
+  "sources": [
+    {
+      "source_id": "INKAR",
+      "source_type": "inkar",
+      "status": "success",
+      "duration_seconds": 6.819,
+      "added": 0,
+      "changed": 0,
+      "deleted": 0,
+      "warnings": [
+        "Indikatorfelder laut Konfiguration; ihre fachliche Zuordnung wurde nicht geprüft."
+      ],
+      "error": null,
+      "input_rows": 82600,
+      "source_rows": 82600,
+      "accepted_rows": 82600,
+      "bulk_status": "applied",
+      "indicator_fields": [
+        "Bereich",
+        "Kuerzel",
+        "Indikator"
+      ],
+      "missing_geography_policy": "error",
+      "allowed_missing_geography_codes": [],
+      "metadata_rows_verified": 1,
+      "source_granularities_refreshed": true,
+      "omitted_geography_rows": 0,
+      "omitted_geography_codes": [],
+      "unreferenced_geography_rows": 0,
+      "unreferenced_geography_codes": [],
+      "skipped_value_deleted": 0,
+      "source_absent_deleted": 0
+    }
+  ]
+}

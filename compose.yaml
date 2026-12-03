@@ -1,0 +1,49 @@
+services:
+  postgis:
+    image: postgis/postgis:18-3.7
+    profiles: [local-db]
+    env_file:
+      - ${MOSIDI_ENV_FILE:?Set MOSIDI_ENV_FILE to a protected environment file}
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    volumes:
+      - mosidi_postgis_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER:-postgres}\" -d \"$${POSTGRES_DB:-postgres}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  importer:
+    build:
+      context: .
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=268435456,nosuid,nodev,noexec
+    env_file:
+      - ${MOSIDI_ENV_FILE:?Set MOSIDI_ENV_FILE to a protected environment file}
+    environment:
+      POSTGRES_PASSWORD: ""
+    volumes:
+      - type: bind
+        source: ${MOSIDI_CONFIG_DIR:?Set MOSIDI_CONFIG_DIR}
+        target: /data/config
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${MOSIDI_INPUT_DIR:?Set MOSIDI_INPUT_DIR}
+        target: /data/input
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${MOSIDI_WORK_DIR:?Set MOSIDI_WORK_DIR}
+        target: /data/work
+        bind:
+          create_host_path: false
+
+volumes:
+  mosidi_postgis_data:

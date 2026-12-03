@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierter Dockerfile-Bau und Funktionstest des Import-Einstiegs einschließlich BORIS-Identifier- und Dienstfehlerkorrektur",
+  "build_context_sha256": "b26a2c7a1361b3cfc9122c390c5906ec586c6ea946710c12e6c0005c0f92978d",
+  "image_id": "sha256:b40c47b4d9218c0d31def41ada3d2a15bbe8d5c9cb261da3e4728cb5072b4f1f",
+  "result": "passed",
+  "verified": [
+    "Dockerfile mit Python-, GDAL-, Psycopg- und inflate64-Abhängigkeiten gebaut",
+    "Import-Einstieg ohne Netzwerk gestartet",
+    "Apache-Lizenzdatei im Image per SHA-256 abgeglichen"
+  ],
+  "apache_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "test_image_and_temporary_context_removed": true,
+  "limitations": "Der Bautest ersetzt weder den vollständigen Datenimport noch die Prüfung der Zielumgebung. Die Drittanbieterübersicht wurde nach diesem Build redaktionell ergänzt."
+}

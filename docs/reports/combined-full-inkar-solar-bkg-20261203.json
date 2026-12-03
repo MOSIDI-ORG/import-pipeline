@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierter gemeinsamer Compose-Import mit vollständiger vorbereiteter INKAR-Stufe, SolarAtlas-WFS und BKG-Gemeindegeometrien",
+  "code_snapshot_zip_sha256": "69bb2556cadbbf4bcd36ea568fd96f0029bcedf621a0ba98b4eec1c3a048a7f5",
+  "original_test_result_sha256": "01b88f9232760d3a6c62ce530076248a02e8c01c485120499ef1603c61fb971e",
+  "result": "passed",
+  "duration_seconds": 4689.597,
+  "inkar_rows": 33547606,
+  "inkar_catalog_entries_inserted": 355,
+  "missing_bkg_geometries_inserted": 32,
+  "municipality_geometries_after_import": 10978,
+  "existing_geometry_hash_preserved": true,
+  "old_inkar_test_rows_remaining": 0,
+  "foreign_source_test_rows_preserved": 1,
+  "solaratlas_features": 413,
+  "solaratlas_mapped_values": 63602,
+  "solaratlas_repaired_geometries": 37,
+  "solaratlas_geometries_with_collapsed_parts": 25,
+  "database_storage_bytes_after_import": 28855088831,
+  "temporary_server_data_and_test_resources_removed": true,
+  "limitations": "Isolierter Test mit vorbereiteten Eingangsdaten; kein Nachweis der Installation oder Abnahme in der Kundenzielumgebung. Die WFS-Antwort ist keine atomare Momentaufnahme."
+}

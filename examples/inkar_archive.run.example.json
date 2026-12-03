@@ -1,0 +1,18 @@
+{
+  "archive_url": "https://www.bbr-server.de/imagemap/inkar/download/inkar_2025.zip",
+  "zip_member": "inkar_2025.csv",
+  "raumbezug": "Gemeinden",
+  "source_id": "INKAR",
+  "bkg_geopackage_path": "/data/input/bkg_vg250_ew_2023.gpkg",
+  "replace_source_scope": true,
+  "sync_inkar_catalog": true,
+  "indicator_fields": ["Bereich", "Kuerzel", "Indikator"],
+  "max_archive_bytes": 1073741824,
+  "archive_path": "/data/work/inkar-archive-{run_id}.zip",
+  "raw_stage_path": "/data/work/inkar-raw-{run_id}.jsonl.gz",
+  "raw_index_path": "/data/work/inkar-index-{run_id}.sqlite",
+  "raw_report_path": "/data/work/inkar-raw-report-{run_id}.json",
+  "target_stage_path": "/data/work/inkar-target-{run_id}.jsonl.gz",
+  "mapping_report_path": "/data/work/inkar-mapping-report-{run_id}.json",
+  "combined_config_path": "/data/work/inkar-combined-{run_id}.json"
+}

@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.sh text eol=lf
+third_party/inflate64-1.0.4/COPYING -text
+third_party/inflate64-1.0.4/LICENSES.txt -text
+.gitignore text eol=lf
+.gitattributes text eol=lf

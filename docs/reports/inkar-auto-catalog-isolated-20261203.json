@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "scope": "Isolierte PostgreSQL-/PostGIS-Tests des INKAR-Imports mit synthetischen Daten",
+  "code_test_archive_sha256": "72a3173c365d60483e316f3394320d2e07f6366c95bd06199e1a35139718a7cd",
+  "tests_run": 55,
+  "tests_skipped": 0,
+  "result": "passed",
+  "verified": [
+    "Automatische Katalogpflege über den regulären INKAR-Bulkimport ohne explizite Metadaten",
+    "Erhalt anderer Quellen, bestehender Geometrien und Transaktions-Rollback"
+  ],
+  "container_and_temporary_files_removed": true,
+  "limitations": "Synthetische Daten; der vollständige gemeinsame Import und die Kundenzielumgebung sind nicht durch diesen Test belegt."
+}

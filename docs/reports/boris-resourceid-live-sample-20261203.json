@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-03",
+  "scope": "Aktuelle öffentliche WFS-Abfrage von 50 referenzierten BORIS-Flächen",
+  "code_archive_sha256": "20d87989e2662dd138020edf7eedb44dc2b4f9f6c40659de662b332a86bd80ab",
+  "requested_area_ids": 50,
+  "returned_exact_area_ids": 50,
+  "response_bytes": 535728,
+  "raw_codespace_entries_compared": 50,
+  "result": "passed_for_id_matching_and_gml_identifier_metadata",
+  "container_network_and_temporary_files_removed": true,
+  "limitations": "Stichprobe, kein vollständiger Liveimport. GDAL meldet weiterhin doppelt benannte Identifier-Felder; die GML-Identifier-Texte und codeSpace-Angaben wurden deshalb aus der Rohantwort gesondert erhalten und für diese 50 Flächen verglichen."
+}
