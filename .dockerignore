@@ -1,5 +1,6 @@
 *
 !pyproject.toml
+!LICENSE-APACHE-2.0
 !THIRD_PARTY.md
 !src/
 !src/**

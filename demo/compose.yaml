@@ -1,6 +1,8 @@
 services:
   demo-db:
     image: postgis/postgis:18-3.7
+    # The image is published for amd64 only; arm64 hosts run it emulated.
+    platform: linux/amd64
     cpus: 1.0
     mem_limit: 768m
     pids_limit: 128
