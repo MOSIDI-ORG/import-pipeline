@@ -3,6 +3,7 @@ from __future__ import annotations
 from contextlib import ExitStack, redirect_stdout
 from io import StringIO
 import json
+import os
 from pathlib import Path
 import stat
 import tempfile
@@ -15,6 +16,9 @@ from mosidi_importservice.database_resource_guard import DatabaseResourceGuardEr
 from mosidi_importservice.engine import Record
 from mosidi_importservice.staging import StageResult, stage_records
 from mosidi_importservice.inkar_bulk import INKARBulkError, _validate_stage_evidence
+
+# Absolute on every platform (a bare "D:/..." path is relative on POSIX).
+_METADATA_PATH = Path(os.path.abspath("/test-input/metadata.json"))
 
 
 def _mock_metadata_file(path, content, *, opened_inode=7, lstat_mode=None):
@@ -537,7 +541,7 @@ class TestCombinedTestImportCLI(unittest.TestCase):
         }
         row["dcat_ap_id"] = (
             f"{row['table_name']}_{row['dcatde_politicalgeocodingleveluri']}_INKAR")
-        metadata = Path("D:/test-input/metadata.json")
+        metadata = _METADATA_PATH
         stack, _, _ = _mock_metadata_file(metadata, json.dumps([row]).encode("utf-8"))
         with stack:
             args = _args()
@@ -553,7 +557,7 @@ class TestCombinedTestImportCLI(unittest.TestCase):
         self.assertTrue(forwarded["refresh_source_granularities"])
 
     def test_invalid_metadata_blocks_before_wfs_access(self):
-        metadata = Path("D:/test-input/metadata.json")
+        metadata = _METADATA_PATH
         stack, _, _ = _mock_metadata_file(metadata, json.dumps([{
             "table_name": "gemeinde_test",
             "dcatde_politicalgeocodingleveluri": "https://example.invalid/geo",
@@ -573,7 +577,7 @@ class TestCombinedTestImportCLI(unittest.TestCase):
         self.assertEqual(self.inkar_calls, [])
 
     def test_metadata_open_rejects_symlink_and_inode_race(self):
-        path = Path("D:/test-input/metadata.json")
+        path = _METADATA_PATH
         symlink = SimpleNamespace(st_mode=stat.S_IFLNK | 0o777, st_dev=3, st_ino=7)
         with patch.object(cli.os, "O_NOFOLLOW", 0x100000, create=True), \
              patch.object(cli.os, "O_NONBLOCK", 0x200000, create=True), \
@@ -594,7 +598,7 @@ class TestCombinedTestImportCLI(unittest.TestCase):
         with patch.object(cli.os, "O_NOFOLLOW", None, create=True), \
              patch.object(cli.os, "lstat") as lstat:
             with self.assertRaisesRegex(cli.TestImportCLIError, "Secure metadata file opening"):
-                cli._read_inkar_metadata(Path("D:/test-input/metadata.json"), "INKAR", False)
+                cli._read_inkar_metadata(_METADATA_PATH, "INKAR", False)
         lstat.assert_not_called()
 
     def test_refresh_requires_explicit_metadata_before_wfs_access(self):
@@ -628,7 +632,7 @@ class TestCombinedTestImportCLI(unittest.TestCase):
         for field, value in invalid_fields:
             with self.subTest(field=field, value_type=type(value).__name__):
                 row = dict(base, **{field: value})
-                metadata = Path("D:/test-input/metadata.json")
+                metadata = _METADATA_PATH
                 stack, _, _ = _mock_metadata_file(
                     metadata, json.dumps([row]).encode("utf-8"))
                 args = _args()
